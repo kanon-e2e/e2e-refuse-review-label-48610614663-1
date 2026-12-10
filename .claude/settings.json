@@ -1,0 +1,15 @@
+{
+  "extraKnownMarketplaces": {
+    "kanon": {
+      "source": {
+        "source": "github",
+        "repo": "yedeya-labs/kanon",
+        "ref": "v0.45.0"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "kanon@kanon": true
+  }
+}
